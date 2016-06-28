@@ -4,5 +4,7 @@
 * sudo /opt/kanku/bin/kanku setup --devel
 * REBOOT
 * create new Project 
+
     mkdir myNewProject
+
 * kanku init --memory 512 --cpu 1
